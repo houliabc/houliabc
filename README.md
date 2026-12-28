@@ -1,40 +1,57 @@
-# 👋 Hi, I'm houli (刘杰)
+# 👋 Hi there, I'm houli!
 
-> 软件工程本科在读（2027 届）｜ 求职方向：Java 后端开发（广州 / 深圳）
+> Check out my personal blog here [houliabc.dpdns.org](https://houliabc.dpdns.org/)
 >
-> 个人博客：[houliabc.dpdns.org](https://houliabc.dpdns.org/) ｜ 邮箱：1823003955@qq.com
+> Check out my channel here [bilibili.com](https://space.bilibili.com/110090720)
 
-## 🛠️ 技术栈
+## 👩‍💻 About Me
 
-- **后端开发**：Java、Spring Boot、Spring MVC、Spring AI、Spring Data JPA、Flyway、RESTful API、WebSocket
-- **数据库与中间件**：MySQL、PostgreSQL（pgvector）、Redis Streams
-- **前端与脚本**：JavaScript、TypeScript、Next.js、Tailwind CSS
-- **工程工具**：Git、Linux、Docker Compose、Gradle
+- 🎓 Studying undergraduate in Hanshan Normal University（USNU） `(now - 2027)`
 
-## 🚀 主要项目
+## 🌱 Currently Exploring
 
-### [Bilibili Search Purify](https://github.com/houliabc/bilibili-search-purify) · GitHub 280+ Star
+- C++
+- DataStructure
+- CSAPP
+- Exercise
+- Cooking
 
-基于 Tampermonkey 的 B 站搜索结果净化脚本，采用 MIT 协议开源。通过关键词匹配与多维正则黑名单过滤无关、标题党和擦边内容，使用 `MutationObserver` + `requestAnimationFrame` 合并高频 DOM 变更并调度过滤，兼容 SPA 翻页与无限下拉，加入全屏蔽时的白屏兜底。
+## 🛠️ Skills
 
-### InterviewGuide 面试平台
+### Languages
 
-面向 Java 后端校招复习的在线面试练习平台。基于 Java 25 + Spring Boot 4 构建分层后端，使用 Spring Data JPA + PostgreSQL（pgvector）持久化、Flyway 管理数据库迁移、Redis Streams 处理异步任务、WebSocket 支持语音面试；集成 Spring AI 实现多 Provider 切换、简历评分与知识库 RAG 问答。
+![Java][java-badge] ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=fff) ![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white) ![Python][python-badge] ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=fff) ![JavaScript][javascript-badge] ![TypeScript][typescript-badge] ![CSS](https://img.shields.io/badge/CSS-663399?logo=css3&logoColor=fff) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)
 
-### [Houliabc's ink](https://houliabc.dpdns.org/) · 个人技术博客
+### Backend & Frameworks
 
-使用 Next.js（App Router）+ TypeScript + Tailwind CSS + Markdown 搭建并部署的个人技术博客，集成 MiniSearch 全文搜索、Waline 评论、RSS / Sitemap / JSON-LD，以及文章阅读量、站点 UV/PV 与点赞统计。
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white) ![Spring MVC](https://img.shields.io/badge/Spring%20MVC-6DB33F?logo=spring&logoColor=white) ![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?logo=spring&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?logo=spring&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-CC0200?logo=flyway&logoColor=white) ![RESTful API](https://img.shields.io/badge/RESTful%20API-009688) ![WebSocket](https://img.shields.io/badge/WebSocket-010101) ![Next.js][nextjs-badge]
 
-## 📫 联系我
+### Tools & DevOps
 
-- 博客：[houliabc.dpdns.org](https://houliabc.dpdns.org/)
-- 邮箱：1823003955@qq.com
-- GitHub：[github.com/houliabc](https://github.com/houliabc)
+![](https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white) ![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Docker][docker-badge] ![Gradle](https://img.shields.io/badge/Gradle-02303A?logo=gradle&logoColor=white) ![Cloudflare][cloudflare-badge] ![Vercel][vercel-badge]
+
+### Databases
+
+![MySQL][mysql-badge] ![PostgreSQL][psql-badge] ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![PostgreSQL pgvector](https://img.shields.io/badge/PostgreSQL-pgvector-336791?logo=postgresql&logoColor=white) ![Oracle](https://custom-icon-badges.demolab.com/badge/Oracle-F80000?logo=oracle&logoColor=fff)
 
 ---
 
 <img src="https://raw.githubusercontent.com/houliabc/houliabc/refs/heads/output/github-contribution-grid-snake.svg" style="zoom:150%;" />
 
-[![GitHub Profile](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=houliabc&theme=tokyonight)](https://github.com/houliabc)
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=houliabc&show_icons=true&theme=tokyonight)](https://github.com/houliabc)
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=houliabc&locale=en&hide_title=false&layout=compact&card_width=470&langs_count=10&theme=dracula&hide_border=false" />
+[![GitHub Profile][gh-profile-card]][gh-profile-card-link]
+[![GitHub Stats][gh-stats]][gh-profile-card-link]  
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=houliabc&locale=en&hide_title=false&layout=compact&card_width=470&langs_count=10&theme=dracula&hide_border=false"/>
+
+[gh-stats]: https://github-readme-stats.vercel.app/api?username=houliabc&show_icons=true&theme=tokyonight
+[gh-profile-card]: https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=houliabc&theme=tokyonight
+[gh-profile-card-link]: https://raw.githubusercontent.com/houliabc/houliabc/main/profile-summary-card-output/tokyonight/0-profile-details.svg
+[javascript-badge]: https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black
+[nextjs-badge]: https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white
+[python-badge]: https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=ffffff
+[typescript-badge]: https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white
+[vercel-badge]: https://img.shields.io/badge/Vercel-%23000000.svg?logo=vercel&logoColor=white
+[mysql-badge]: https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff
+[psql-badge]: https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white
+[docker-badge]: https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff
+[java-badge]: https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white
+[cloudflare-badge]: https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white
