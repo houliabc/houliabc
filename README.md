@@ -36,11 +36,16 @@
 
 ---
 
+<details>
+<summary>📊 GitHub 统计 · 贡献贪吃蛇（点击展开）</summary>
+
 <img src="https://raw.githubusercontent.com/houliabc/houliabc/refs/heads/output/github-contribution-grid-snake.svg" style="zoom:150%;" />
 
 [![GitHub Profile][gh-profile-card]][gh-profile-card-link]
 [![GitHub Stats][gh-stats]][gh-profile-card-link]  
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=houliabc&locale=en&hide_title=false&layout=compact&card_width=470&langs_count=10&theme=dracula&hide_border=false"/>
+
+</details>
 
 [gh-stats]: https://github-readme-stats.vercel.app/api?username=houliabc&show_icons=true&theme=tokyonight
 [gh-profile-card]: https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=houliabc&theme=tokyonight
